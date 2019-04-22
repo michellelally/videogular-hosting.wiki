@@ -8,6 +8,7 @@ AngularJS is a JavaScript framework written in JavaScript. Reuse your code and a
 
 ### Firebase 
 The Firebase Realtime Database is a cloud-hosted database. Data is stored as JSON and synchronized in realtime to every connected client. Store and sync data with a NoSQL cloud database, Firebase lets you build rich, collaborative applications by allowing secure access to the database directly from client-side code.
+***
 **Why**
 We used Firebase mostly because we wanted to try something new, something we have never been taught in class. We knew from day one that we wanted to use Angular to develop a web app as it was a framework we both enjoyed learning in class and we had heard that Firebase simplifies all the backend tasks of an Angular project so it was decided that we build our application around a Firebase database. 
 Firebase offers more features other than providing a database, it can also deploy your app and gives your project a subdomain on the firebaseapp.com domain by giving you a URL that anyone can access and see your app live. 
