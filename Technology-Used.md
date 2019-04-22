@@ -50,6 +50,8 @@ Angular uses HTML5 which provides users with a video element to stream videos. T
 
 This is a media framework written in Angular 2+. With Videogular, you can play HTML5 video, audio, or any other content that you want. The biggest difference between Videogular and other video players is that you write tags to set up your player instead of JavaScript. It suited our needs of providing the user with many videos and for them to click on which one they would like to watch as building video playlists was a breeze after reading a couple articles
 
+***
+
 ### Azure Storage
 
 Azure Storage is Microsoft's cloud storage solution. Azure Storage provides storage for data objects that is highly available, secure, durable, manageable and accessible. It includes data services for storing Blobs, Files and Databases.
