@@ -2,7 +2,7 @@
 This describes the technology and libraries used to build this application. 
 I will provide links to websites and articles that helped me with choosing these technologies and where I got my information from. 
 
-* Firebase 
+### * Firebase 
 The Firebase Realtime Database is a cloud-hosted database. Data is stored as JSON and synchronized in realtime to every connected client. Store and sync data with a NoSQL cloud database, Firebase lets you build rich, collaborative applications by allowing secure access to the database directly from client-side code.
 **Why**
 
