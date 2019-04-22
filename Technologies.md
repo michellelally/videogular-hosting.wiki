@@ -1,4 +1,4 @@
-# Technologies
+# Technology Used
 This describes the technology and libraries used to build this application. 
 I will provide links to websites and articles that helped me with choosing these technologies and where I got my information from. 
 
