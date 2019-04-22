@@ -1,5 +1,8 @@
 # Design Methodology
 
+## Agile Development
+![Agile Cycle](https://blog.capterra.com/wp-content/uploads/2017/01/pmi-720x617.png)
+
 ***
 
 ## Table of Contents
