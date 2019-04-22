@@ -4,6 +4,7 @@ I will provide links to websites and articles that helped me with choosing these
 
 * Firebase 
 The Firebase Realtime Database is a cloud-hosted database. Data is stored as JSON and synchronized in realtime to every connected client. Store and sync data with a NoSQL cloud database, Firebase lets you build rich, collaborative applications by allowing secure access to the database directly from client-side code.
+**Why**
 
 * AngularJS
 AngularJS is a JavaScript framework written in JavaScript. Reuse your code and abilities to build apps for any deployment target. For web, mobile web, native mobile and native desktop.
@@ -15,4 +16,9 @@ npm is the world’s largest software registry. Open source developers from ever
 HTML5 is the latest evolution of the standard that defines HTML. It's actually three kinds of code: HTML, which provides the structure; Cascading Style Sheets (CSS), which take care of presentation; and JavaScript, which makes things happen
 
 * Videogular
-The HTML5 video player for AngularJS. It is a video application framework for desktop and mobile powered by AngularJS
+The HTML5 video player for AngularJS. It is a video application framework for desktop and mobile powered by AngularJS. Videogular is a media framework written in Angular 2+. With Videogular, you can play HTML5 video, audio, or any other content that you want
+
+[Firebase Quickstart](https://firebase.google.com/docs/firestore/quickstart)
+[Firebase Tutorial](https://www.techiediaries.com/angular-firestore-tutorial/)
+[Videogular Github](https://github.com/videogular/videogular2)
+[Videogular Tutorial](https://www.toptal.com/angular-js/angular-video-player-videogular)
