@@ -14,6 +14,14 @@ Then we debated switching to MySQL so we could still be learning something new s
 
 The documents in the database need a unique ID which I thought was automatically generated when trying to post data, but I was wrong and I had to generate a unique ID in the code and pass it to the database. I done this using a get current date and time method since this should never be the same
 
-After all the problems Firebase threw at us, I'm happy we kept with it and got to learn how to use this tool. It really does eliminate a lot of the backend code the developer has to provide and it made things simpler, once you know what to do. I would be up for using this service again in the future
+After all the problems Firebase threw at us, I'm happy we kept with it and got to learn how to use this tool. It really does eliminate a lot of the backend code the developer has to provide and it made things simpler, once you know what to do. I would recommened using Firebase but do be aware of the problems I mentioned above be up for using this service again in the future
+
+***
 
 ### Storage for large files 
+
+When we first decided to make a Video Hosting App, we didn't really think it through. We thought that it would be possible to store the video in the database to be proven extremely wrong. In class, we had just been shown how to store BLOBS using MySQL so we presumed it would be feasible to do the same with Firebase. After a few meetings with our Project Supervisor, we became aware it is impossible to store videos in a database and were informed we would need some cloud storage for them instead.  
+
+Once we had the database up and running, I was using dummy video samples to test the video player. Everything was running smoothly with the sample videos so then it was time to play videos that I had stored locally on my machine. 
+
+As I mentioned earlier, Firebase storage was considered until I discovered it's only useful for storing very short videos and small files which was no use. Many Google searches later, Azure's name was mentioned for storing Blobs for large files which was exactly what we needed. 
