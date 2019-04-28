@@ -13,8 +13,10 @@ This puts more emphasis on the functionality and usability of the product than t
 The system values customer collaboration over contract negotiations.
 ### Responding to change
 This is perhaps the most important part. This means the development has to be flexible and changeable instead of following a strict plan. This is because a customers needs will change.
+### Why Agile over Waterfall
+The main difference for waterfall, is that it requires a separate testing phase. We didn't need this as our project isn't on a large scale.
 ### How this applied to us
-This was similar to our situation where we weren't exactly sure what our final product would be during the first few weeks of our development. Our outlook on the project might slightly differ from week-to-week.
+Agile was perfect for our situation because we weren't exactly sure what our final product would be during the first few weeks of our development. Our outlook on the project might slightly differ from week-to-week.
 
 ## Table of Contents
 [Introduction](https://github.com/michellelally/PPIT-Project/wiki/Introduction)
