@@ -1,5 +1,12 @@
 # Features of the Implementation
 
+## The main features used to tie our application together are:
+### Angular material
+We used angular material as we felt it was the cleanest looking UI.
+### Videogular 
+This is the VG player we used in our watch videos page. It was straightforward to integrate into our app and avails of all the useful features in playback windows. Play/pause, seeking, speed, volume, etc.
+### Tables
+Tables are the easiest and cleanest to display data 
 ***
 
 ## Table of Contents
