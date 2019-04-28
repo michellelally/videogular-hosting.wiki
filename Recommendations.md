@@ -1,1 +1,3 @@
 # Recommendations for Future Development
+1. For future development of our project, it would be ideal for us to use one database instead of one to hold URLs and one to hold files. This would lead to less moving parts and cleaner, more concise code. 
+1. We would also implement an edit function for entries. This would allow the user to change the Name or Type of the video. Changing the URL isn't needed.
